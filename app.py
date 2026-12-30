@@ -29,7 +29,7 @@ def L(en, ko):
     return ko if KO else en
 
 
-TITLE = L("Multiplier Debate", "승수 논쟁")
+TITLE = L("Multiplier Debate", "재정승수 논쟁")
 st.set_page_config(page_title=TITLE, page_icon="\U0001F3DB️", layout="wide")
 if st.query_params.get("view") == "appendix":
     appendix.render(KO)
