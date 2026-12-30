@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Schools of Macroeconomics Simulator</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/mountable@0.75.0/build/stlite.css" />
+</head>
+<body>
+  <div id="root">Loading the models (the first visit downloads the Python runtime and can take a minute)...</div>
+  <script src="https://cdn.jsdelivr.net/npm/@stlite/mountable@0.75.0/build/stlite.js"></script>
+  <script>
+    stlite.mount({
+      requirements: ["numpy", "scipy", "pandas", "plotly"],
+      entrypoint: "app.py",
+      files: {
+        "app.py": { url: "./app.py?v=064045e664" },
+        "appendix.py": { url: "./appendix.py?v=06614280cb" },
+        "schools.py": { url: "./schools.py?v=b80d7f9928" },
+        "kgu_emblem.png": { url: "./kgu_emblem.png?v=8681fa8d8b" },
+        "rbc_model.py": { url: "./rbc_model.py?v=1402a7a000" },
+        "rbc_solver.py": { url: "./rbc_solver.py?v=77699f0bf8" },
+        "nk_model.py": { url: "./nk_model.py?v=2a717327fb" },
+        "pk_model.py": { url: "./pk_model.py?v=2838a85fcb" },
+        "hybrid_model.py": { url: "./hybrid_model.py?v=ec2ec7b719" }
+      },
+    }, document.getElementById("root"));
+  </script>
+</body>
+</html>
