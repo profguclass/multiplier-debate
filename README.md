@@ -1,4 +1,4 @@
-# Schools of Macroeconomics Simulator
+# Multiplier Debate
 
 An interactive page, in English and Korean, that hits the RBC, New Keynesian (NK) and post-Keynesian (PK1-PK3) models
 with the same shock and shows where they agree, where they differ, and which component makes the difference. The layout
